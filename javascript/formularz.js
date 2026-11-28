@@ -21,7 +21,7 @@ const BLAD_IMIENIA = IMIE.nextElementSibling.querySelector(".blad-tresci");
 const POPRAWNE_IMIE = IMIE.nextElementSibling.querySelector(".poprawna-tresc");
 let sprawdzImie = () => {
   if (IMIE.value.trim() === "") {
-    BLAD_IMIENIA.textContent = "Pole musi byc uzupelnione...";
+    BLAD_IMIENIA.textContent = "Pole musi być uzupełnione...";
     BLAD_IMIENIA.style.display = "flex";
     POPRAWNE_IMIE.style.display = "none";
     IMIE.style.borderColor = "red";
@@ -52,17 +52,17 @@ let sprawdzEmail = () => {
   const wartosc = EMAIL.value.trim();
 
   if (wartosc === "") {
-    BLAD_EMAILA.textContent = "Pole musi byc uzupelnione...";
+    BLAD_EMAILA.textContent = "Pole musi być uzupełnione...";
     BLAD_EMAILA.style.display = "flex";
     POPRAWNY_EMAIL.style.display = "none";
     EMAIL.style.borderColor = "red";
   } else if (!wartosc.includes("@")) {
-    BLAD_EMAILA.textContent = "Adres musi zawierac znak @..";
+    BLAD_EMAILA.textContent = "Adres musi zawierać znak @..";
     BLAD_EMAILA.style.display = "flex";
     POPRAWNY_EMAIL.style.display = "none";
     EMAIL.style.borderColor = "red";
   } else if (wartosc.length < 6) {
-    BLAD_EMAILA.textContent = "Adres e-mail jest za krotki..";
+    BLAD_EMAILA.textContent = "Adres e-mail jest za krótki..";
     BLAD_EMAILA.style.display = "flex";
     POPRAWNY_EMAIL.style.display = "none";
     EMAIL.style.borderColor = "red";
@@ -89,7 +89,7 @@ let sprawdzTel = () => {
   TEL.value = wartosc;
 
   if (wartosc === "") {
-    BLAD_TELEFONU.textContent = "Pole musi byc uzupelnione...";
+    BLAD_TELEFONU.textContent = "Pole musi być uzupełnione...";
     BLAD_TELEFONU.style.display = "flex";
     POPRAWNY_TELEFON.style.display = "none";
     TEL.style.borderColor = "red";

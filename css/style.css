@@ -558,7 +558,6 @@ h2 {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  border: 3px solid var(--oliwkowy);
   background: rgba(0, 0, 0, 0.55);
   color: #d4e157;
   font-family: "Courier New", Courier, monospace;
