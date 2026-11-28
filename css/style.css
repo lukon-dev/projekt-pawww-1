@@ -61,6 +61,41 @@ body {
   color: var(--zielony-ciemny);
 }
 
+#kraje-ciekawostka {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  text-align: center;
+  background-color: var(--jasny, aliceblue);
+  border: 1px solid var(--szary, #ccc);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px var(--czern-10, rgba(0, 0, 0, 0.1));
+}
+
+#kraje-ciekawostka h2 {
+  color: var(--oliwkowy, olive);
+}
+
+#kraje-ciekawostka-tekst {
+  min-height: 60px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+#kraje-ciekawostka-przycisk {
+  background-color: var(--oliwkowy, olive);
+  color: var(--biel, white);
+  border: none;
+  border-radius: 20px;
+  padding: 10px 22px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#kraje-ciekawostka-przycisk:hover {
+  background-color: var(--zielony-ciemny, rgb(10, 80, 10));
+}
 #logo img {
   border-radius: 50%;
   height: 100px;
