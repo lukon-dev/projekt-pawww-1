@@ -219,7 +219,16 @@ img {
   max-width: 700px;
   line-height: 1.5;
 }
-
+main > figure{
+  text-align: center;
+}
+#podpis{
+  color: gray;
+  font-style: italic;
+}
+#wyroznione a{
+  color: #d4e157;
+}
 nav ul {
   display: flex;
   justify-content: space-around;
@@ -227,7 +236,6 @@ nav ul {
 nav ul li {
   border-radius: 5px;
   list-style: none;
-  padding: 5px;
   transition: all 0.3s linear;
 }
 nav ul li:hover {
@@ -239,6 +247,8 @@ nav ul li:hover {
 nav ul li a {
   color: var(--czern);
   transition: linear 0.5s;
+  display: block;
+  padding: 5px;
 }
 
 nav p {

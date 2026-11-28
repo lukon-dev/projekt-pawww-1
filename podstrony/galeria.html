@@ -1,13 +1,16 @@
 <!doctype html>
 <html lang="pl">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/style.css">
-    <link rel="icon" href="../img/favicon.png">
-    <meta name="description" content="Projekt 1">
-    <meta name="keywords" content="HTML5, CSS3, JavaScript">
-    <meta name="author" content="Łukasz Klus">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="icon" href="../img/favicon.png" />
+    <meta
+      name="description"
+      content="Galeria zdjęć dań i miejsc kuchni śródziemnomorskiej"
+    />
+    <meta name="keywords" content="HTML5, CSS3, JavaScript" />
+    <meta name="author" content="Łukasz Klus" />
     <title>Galeria – Słońce w słoiku</title>
   </head>
   <body>
@@ -17,7 +20,8 @@
           <a href="../index.html"
             ><img
               src="../img/logo.jpg"
-              alt="Logo Słońce w słoiku, słoik z zachodzącym słońcem">Słońce w słoiku</a
+              alt="Logo Słońce w słoiku, słoik z zachodzącym słońcem"
+            />Słońce w słoiku</a
           >
         </p>
         <ul>
@@ -33,32 +37,107 @@
 
     <main>
       <h1>Galeria</h1>
-      <p id="intro-galeria">Rozgość się między smakami i kadrami z podróży. Kliknij dowolną miniaturę, żeby przyjrzeć się ujęciu z bliska.</p>
-
-      <img id="duze" src="../img/pizza.jpg" alt="Zdjęcie wybranego dania">
-      <p id="opis-galerii">Dania z oliwą, świeżymi ziołami i miejsca, w których kuchnia smakuje najlepiej.</p>
+      <p id="intro-galeria">
+        Rozgość się między smakami i kadrami z podróży. Kliknij dowolną
+        miniaturę, żeby przyjrzeć się ujęciu z bliska.
+      </p>
+      <figure>
+        <img id="duze" src="../img/pizza.jpg" alt="Pizza margherita" />
+        <figcaption>
+          <small id="podpis"
+            >Pizza margherita. Zdjęcie: Diego Arenas de Rodrigo</small
+          >
+        </figcaption>
+      </figure>
+      <p id="opis-galerii">
+        Dania z oliwą, świeżymi ziołami i miejsca, w których kuchnia smakuje
+        najlepiej.
+      </p>
 
       <div id="miniatury">
-        <img data-kategoria="dania" src="../img/pizza.jpg" alt="Pizza margherita"
-             onclick="document.getElementById('duze').src='../img/pizza.jpg'">
-        <img data-kategoria="dania" src="../img/spaghetti.jpg" alt="Spaghetti pomodoro"
-             onclick="document.getElementById('duze').src='../img/spaghetti.jpg'">
-        <img data-kategoria="dania" src="../img/salatka-grecka.jpg" alt="Sałatka grecka"
-             onclick="document.getElementById('duze').src='../img/salatka-grecka.jpg'">
-        <img data-kategoria="dania" src="../img/losos.jpg" alt="Łosoś z cytryną"
-             onclick="document.getElementById('duze').src='../img/losos.jpg'">
-        <img data-kategoria="kraje" src="../img/grecja.jpg" alt="Grecja"
-             onclick="document.getElementById('duze').src='../img/grecja.jpg'">
-        <img data-kategoria="kraje" src="../img/hiszpania.jpg" alt="Hiszpania"
-             onclick="document.getElementById('duze').src='../img/hiszpania.jpg'">
+        <img
+          data-kategoria="dania"
+          src="../img/pizza.jpg"
+          alt="Pizza margherita"
+          onclick="
+            document.getElementById('duze').src = '../img/pizza.jpg';
+            document.getElementById('duze').alt = this.alt;
+            document.getElementById('podpis').textContent =
+              'Pizza margherita. Zdjęcie: Diego Arenas de Rodrigo';
+          "
+        />
+        <img
+          data-kategoria="dania"
+          src="../img/spaghetti.jpg"
+          alt="Spaghetti pomodoro"
+          onclick="
+            document.getElementById('duze').src = '../img/spaghetti.jpg';
+            document.getElementById('duze').alt = this.alt;
+            document.getElementById('podpis').textContent =
+              'Spaghetti pomodoro. Zdjęcie: Orkun Orcan';
+          "
+        />
+        <img
+          data-kategoria="dania"
+          src="../img/salatka-grecka.jpg"
+          alt="Sałatka grecka"
+          onclick="
+            document.getElementById('duze').src = '../img/salatka-grecka.jpg';
+            document.getElementById('duze').alt = this.alt;
+            document.getElementById('podpis').textContent =
+              'Sałatka grecka (Horiatiki). Zdjęcie: uvlik05';
+          "
+        />
+        <img
+          data-kategoria="dania"
+          src="../img/losos.jpg"
+          alt="Łosoś z cytryną"
+          onclick="
+            document.getElementById('duze').src = '../img/losos.jpg';
+            document.getElementById('duze').alt = this.alt;
+            document.getElementById('podpis').textContent =
+              'Łosoś z cytryną. Zdjęcie: Jeff Ahmadi';
+          "
+        />
+        <img
+          data-kategoria="kraje"
+          src="../img/wlochy.jpg"
+          alt="Włochy"
+          onclick="
+            document.getElementById('duze').src = '../img/wlochy.jpg';
+            document.getElementById('duze').alt = this.alt;
+            document.getElementById('podpis').textContent =
+              'Włochy. Obraz wygenerowany przez AI (Gemini)';
+          "
+        />
+        <img
+          data-kategoria="kraje"
+          src="../img/grecja.jpg"
+          alt="Grecja"
+          onclick="
+            document.getElementById('duze').src = '../img/grecja.jpg';
+            document.getElementById('duze').alt = this.alt;
+            document.getElementById('podpis').textContent =
+              'Grecja. Obraz wygenerowany przez AI (Gemini)';
+          "
+        />
+        <img
+          data-kategoria="kraje"
+          src="../img/hiszpania.jpg"
+          alt="Hiszpania"
+          onclick="
+            document.getElementById('duze').src = '../img/hiszpania.jpg';
+            document.getElementById('duze').alt = this.alt;
+            document.getElementById('podpis').textContent =
+              'Hiszpania. Obraz wygenerowany przez AI (Gemini)';
+          "
+        />
       </div>
     </main>
 
     <footer>
-      <p>&copy; 2026 Słońce w słoiku. Wszystkie prawa zastrzeżone</p>
+      <p>&copy; 2026 Słońce w słoiku. Wszystkie prawa zastrzeżone.</p>
       <p>Autor: Łukasz Klus</p>
     </footer>
-
-    
   </body>
 </html>
